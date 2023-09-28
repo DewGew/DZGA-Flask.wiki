@@ -5,7 +5,7 @@
 Standalone implementation. It means that you can put this server wherever you want, even on another machine. You need to setup a project in Actions on Google Console. You find instructions below.
 
 Required:
-- Domoticz V2023.2
+- latest Domoticz stable 2023.2 or above.
 - public url
 - python >= 3.5
 - Make local deployment available trough HTTPS with valid certificate with one below:
